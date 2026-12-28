@@ -1007,6 +1007,9 @@
   "install.service.wechat": {
     "label": "WeChat"
   },
+  "install.service.modc": {
+    "label": "My Own Data Center"
+  },
   "install.service.nordvpn": {
     "label": "NordVPN"
   },

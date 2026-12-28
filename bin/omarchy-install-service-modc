@@ -1,0 +1,17 @@
+#!/bin/bash
+
+# omarchy:summary=Install My Own Data Center, a home server for apps, files, VMs, and backups managed in the browser.
+# omarchy:requires-sudo=true
+
+set -e
+
+echo "Installing My Own Data Center..."
+omarchy-pkg-add modc
+
+# Asks for an account password and for sudo, so it needs a terminal.
+echo -e "\nSetting up My Own Data Center..."
+modc-setup
+
+# Over SSH there is no browser to open, so this prints the address instead.
+echo ""
+"$HOME/.local/bin/modc" open || true
